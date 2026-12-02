@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>쪼개 상황실</title>
         <item>
+            <title>1.1.3</title>
+            <pubDate>Wed, 02 Dec 2026 15:07:04 +0900</pubDate>
+            <link>https://github.com/xXkurotoriXx/jjogae-macOS/releases/tag/v1.1.3</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[알림을 종류별로 켜고 끌 수 있습니다. 설정의 macOS 알림 목록은 기본으로 접혀 있습니다.]]></description>
+            <enclosure url="https://github.com/xXkurotoriXx/jjogae-macOS/releases/download/v1.1.3/jjogae-macOS-1.1.3.dmg" length="10491872" type="application/octet-stream" sparkle:edSignature="j7SfJQtkKtcDBm0ipvbgbVbxrLUuVBJ1v97FmPeuotvNJiEylLD0fJRu3sbEc8gVTfYoCZTlf8tJSzRG8O8GAw=="/>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Mon, 23 Nov 2026 09:12:28 +0900</pubDate>
             <link>https://github.com/xXkurotoriXx/jjogae-macOS/releases/tag/v1.1.2</link>
@@ -63,6 +73,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: WmYE4K0yGj+lOBCEcPYCaq7y9pzQGq1itLrxrCW8R4s8RnxP59sAixz11DPZeixrvAUl018wL+jRoZZiu3bPCw==
-length: 4801
+edSignature: 1QaPadPH40tuNjQmC1WynsLvefjAuXinU0LLy1sGHMKHHkLV5Y1o27IGBEJqm75T/v2mAx634uge+TzKj4gYDQ==
+length: 5704
 -->
