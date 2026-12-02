@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>쪼개 상황실</title>
         <item>
+            <title>1.1.4</title>
+            <pubDate>Wed, 02 Dec 2026 15:31:05 +0900</pubDate>
+            <link>https://github.com/xXkurotoriXx/jjogae-macOS/releases/tag/v1.1.4</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[YouTube 설정의 접기·펼치기와 루파 멤버십 다음 결제일 갱신을 개선했습니다.]]></description>
+            <enclosure url="https://github.com/xXkurotoriXx/jjogae-macOS/releases/download/v1.1.4/jjogae-macOS-1.1.4.dmg" length="10463694" type="application/octet-stream" sparkle:edSignature="enM8QD/gvN2t+4yu0CaoWzpxH2rLVVReB1mGmp3aZvxsox7x++mrRiu2mvKpd2akdw0++KLahCwgOF87W1ccBA=="/>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Wed, 02 Dec 2026 15:07:04 +0900</pubDate>
             <link>https://github.com/xXkurotoriXx/jjogae-macOS/releases/tag/v1.1.3</link>
@@ -73,6 +83,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1QaPadPH40tuNjQmC1WynsLvefjAuXinU0LLy1sGHMKHHkLV5Y1o27IGBEJqm75T/v2mAx634uge+TzKj4gYDQ==
-length: 5704
+edSignature: e/hRy4vSzKp1LP31+Vatt4O7DXuRPGdyHObPq19Zka7tPrOyMVLxnf/rktiN6Vgf0YeSWgrAKaPjeRmUZ/uGAA==
+length: 6591
 -->
