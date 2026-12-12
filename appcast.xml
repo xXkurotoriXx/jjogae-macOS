@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>쪼개 상황실</title>
         <item>
+            <title>1.1.5</title>
+            <pubDate>Sun, 13 Dec 2026 01:20:07 +0900</pubDate>
+            <link>https://github.com/xXkurotoriXx/jjogae-macOS/releases/tag/v1.1.5</link>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[YouTube 구독자 수가 갱신되지 않는 문제를 해결하고 방송 기록 JSON 내보내기와 가져오기를 추가했습니다.]]></description>
+            <enclosure url="https://github.com/xXkurotoriXx/jjogae-macOS/releases/download/v1.1.5/jjogae-macOS-1.1.5.dmg" length="10495710" type="application/octet-stream" sparkle:edSignature="aGlmPjmROjJ1lsoy7MSwa50KFpyUdyET0vQhxiNR6u2jkzVOErCNPIf1U6xTCVGuA8N+6n/uu3oIPF/pvdHADQ=="/>
+        </item>
+        <item>
             <title>1.1.4</title>
             <pubDate>Wed, 02 Dec 2026 15:31:05 +0900</pubDate>
             <link>https://github.com/xXkurotoriXx/jjogae-macOS/releases/tag/v1.1.4</link>
@@ -83,6 +93,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: e/hRy4vSzKp1LP31+Vatt4O7DXuRPGdyHObPq19Zka7tPrOyMVLxnf/rktiN6Vgf0YeSWgrAKaPjeRmUZ/uGAA==
-length: 6591
+edSignature: 98sSbZQHIg8seeVvG7HQPUHiEdPpV6o5CLcYengLYhDekNdNzn0h44czAtqtHHDXELZ7Reqz0nyfoYM2ydUXBQ==
+length: 7514
 -->
